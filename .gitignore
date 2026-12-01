@@ -1,0 +1,29 @@
+# --- Secrets
+.env
+
+# --- Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Expo / React Native
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.apk
+*.aab
+
+# --- Editor / SO
+.vscode/
+.idea/
+.DS_Store
+
+# --- Dev
+READ.txt
+clean.png
