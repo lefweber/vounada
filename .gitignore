@@ -25,5 +25,4 @@ ios/
 .DS_Store
 
 # --- Dev
-READ.txt
-clean.png
+ref/
