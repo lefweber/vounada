@@ -6,3 +6,5 @@ class InvalidPolygonError(DomainError):
     """O polígono não respeita as regras (GeoJSON inválido, aberto, etc.)."""
 
 
+class InvalidAreaError(DomainError):
+    """Dados inválidos para uma área (nome vazio, por exemplo)."""
